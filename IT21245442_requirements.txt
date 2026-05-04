@@ -1,0 +1,8 @@
+## Step 1 – Install dependencies (run once)
+pip install playwright openpyxl && playwright install
+
+## Step 2 – (Optional) Regenerate the Excel test-case file
+python generate_test_cases.py
+
+## Step 3 – Run the Playwright test automation
+python test_automation.py --excel "Assignment 1 - Test cases.xlsx" --url "https://www.pixelssuite.com/chat-translator" --input-col "Input" --expected-col "Expected output" --actual-col "Actual output" --status-col "Status" --wait-ms 5000 --type-delay-ms 80 --slow-mo-ms 200 --save-every 1 --keep-open
